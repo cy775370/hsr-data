@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01 18:57:36",
+  "updatedAt": "2026-12-02 15:59:57",
   "totalFeeders": 1105,
   "feeders": [
     {
@@ -12338,7 +12338,7 @@
       "destinationStation": "新烏日",
       "departureTime": "23:17",
       "arrivalTime": "23:28",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -12387,7 +12387,7 @@
       "destinationStation": "彰化",
       "departureTime": "23:29",
       "arrivalTime": "23:39",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -17416,7 +17416,7 @@
       "destinationStation": "豐富",
       "departureTime": "23:46",
       "arrivalTime": "23:49",
-      "delayMinutes": 0,
+      "delayMinutes": 7,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -17450,7 +17450,7 @@
       "destinationStation": "竹南",
       "departureTime": "23:50",
       "arrivalTime": "00:00",
-      "delayMinutes": 0,
+      "delayMinutes": 7,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -17479,7 +17479,7 @@
       "destinationStation": "台中",
       "departureTime": "22:33",
       "arrivalTime": "22:45",
-      "delayMinutes": 0,
+      "delayMinutes": 7,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -17528,7 +17528,7 @@
       "destinationStation": "新烏日",
       "departureTime": "22:23",
       "arrivalTime": "22:32",
-      "delayMinutes": 0,
+      "delayMinutes": 7,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
