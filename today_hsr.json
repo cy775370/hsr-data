@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21 21:34:59",
+  "updatedAt": "2026-12-22 03:10:13",
   "totalTrains": 149,
   "trains": [
     {
@@ -4657,7 +4657,7 @@
       "direction": "SOUTH",
       "start": "南港",
       "end": "左營",
-      "freeCars": "9-12",
+      "freeCars": "10-12",
       "stops": [
         {
           "station": "南港",
