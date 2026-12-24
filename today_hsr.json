@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24 15:33:57",
-  "totalTrains": 192,
+  "updatedAt": "2026-12-24 23:59:49",
+  "totalTrains": 187,
   "trains": [
     {
       "trainNo": "0108",
@@ -1530,7 +1530,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "22:46",
+          "arrivalTime": "22:47",
           "departureTime": "22:49"
         },
         {
@@ -2020,7 +2020,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "09:08",
+          "arrivalTime": "09:07",
           "departureTime": "09:10"
         },
         {
@@ -2236,7 +2236,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "10:08",
+          "arrivalTime": "10:07",
           "departureTime": "10:10"
         },
         {
@@ -2452,7 +2452,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "11:08",
+          "arrivalTime": "11:07",
           "departureTime": "11:10"
         },
         {
@@ -3012,7 +3012,7 @@
         },
         {
           "station": "台南",
-          "arrivalTime": "15:31",
+          "arrivalTime": "15:32",
           "departureTime": "15:33"
         },
         {
@@ -3424,7 +3424,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "16:08",
+          "arrivalTime": "16:07",
           "departureTime": "16:10"
         },
         {
@@ -4504,7 +4504,7 @@
         },
         {
           "station": "桃園",
-          "arrivalTime": "22:02",
+          "arrivalTime": "22:03",
           "departureTime": "22:05"
         },
         {
@@ -4612,7 +4612,7 @@
         },
         {
           "station": "彰化",
-          "arrivalTime": "07:10",
+          "arrivalTime": "07:12",
           "departureTime": "07:13"
         },
         {
@@ -4696,7 +4696,7 @@
         },
         {
           "station": "彰化",
-          "arrivalTime": "07:44",
+          "arrivalTime": "07:42",
           "departureTime": "07:45"
         },
         {
@@ -4770,7 +4770,7 @@
         },
         {
           "station": "雲林",
-          "arrivalTime": "08:40",
+          "arrivalTime": "08:39",
           "departureTime": "08:41"
         },
         {
@@ -6046,7 +6046,7 @@
         },
         {
           "station": "台南",
-          "arrivalTime": "16:39",
+          "arrivalTime": "16:40",
           "departureTime": "16:41"
         },
         {
@@ -6792,41 +6792,75 @@
       ]
     },
     {
-      "trainNo": "1202",
-      "direction": "NORTH",
-      "start": "左營",
-      "end": "南港",
+      "trainNo": "1103",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "左營",
       "freeCars": "10-12",
       "stops": [
         {
-          "station": "左營",
-          "arrivalTime": "06:25",
-          "departureTime": "06:25"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "06:37",
-          "departureTime": "06:38"
-        },
-        {
-          "station": "嘉義",
-          "arrivalTime": "06:55",
-          "departureTime": "06:57"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "07:19",
-          "departureTime": "07:21"
+          "station": "南港",
+          "arrivalTime": "06:35",
+          "departureTime": "06:35"
         },
         {
           "station": "台北",
-          "arrivalTime": "08:04",
-          "departureTime": "08:07"
+          "arrivalTime": "06:43",
+          "departureTime": "06:46"
         },
         {
+          "station": "板橋",
+          "arrivalTime": "06:53",
+          "departureTime": "06:54"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "07:33",
+          "departureTime": "07:35"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "08:20",
+          "departureTime": "08:20"
+        }
+      ]
+    },
+    {
+      "trainNo": "1209",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "左營",
+      "freeCars": "10-12",
+      "stops": [
+        {
           "station": "南港",
-          "arrivalTime": "08:15",
-          "departureTime": "08:15"
+          "arrivalTime": "08:40",
+          "departureTime": "08:40"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "08:48",
+          "departureTime": "08:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "08:58",
+          "departureTime": "08:59"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "09:38",
+          "departureTime": "09:40"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "10:17",
+          "departureTime": "10:18"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "10:30",
+          "departureTime": "10:30"
         }
       ]
     },
@@ -6870,6 +6904,162 @@
       ]
     },
     {
+      "trainNo": "1213",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "左營",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "南港",
+          "arrivalTime": "09:40",
+          "departureTime": "09:40"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "09:48",
+          "departureTime": "09:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "09:58",
+          "departureTime": "09:59"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "10:38",
+          "departureTime": "10:40"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "11:17",
+          "departureTime": "11:18"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "11:30",
+          "departureTime": "11:30"
+        }
+      ]
+    },
+    {
+      "trainNo": "1214",
+      "direction": "NORTH",
+      "start": "左營",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "左營",
+          "arrivalTime": "09:15",
+          "departureTime": "09:15"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "09:27",
+          "departureTime": "09:28"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "10:06",
+          "departureTime": "10:08"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "10:46",
+          "departureTime": "10:47"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "10:54",
+          "departureTime": "10:57"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "11:05",
+          "departureTime": "11:05"
+        }
+      ]
+    },
+    {
+      "trainNo": "1217",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "左營",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "南港",
+          "arrivalTime": "10:40",
+          "departureTime": "10:40"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "10:48",
+          "departureTime": "10:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "10:58",
+          "departureTime": "10:59"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "11:38",
+          "departureTime": "11:40"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "12:17",
+          "departureTime": "12:18"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "12:30",
+          "departureTime": "12:30"
+        }
+      ]
+    },
+    {
+      "trainNo": "1218",
+      "direction": "NORTH",
+      "start": "左營",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "左營",
+          "arrivalTime": "10:15",
+          "departureTime": "10:15"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "10:27",
+          "departureTime": "10:28"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "11:06",
+          "departureTime": "11:08"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "11:46",
+          "departureTime": "11:47"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "11:54",
+          "departureTime": "11:57"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "12:05",
+          "departureTime": "12:05"
+        }
+      ]
+    },
+    {
       "trainNo": "1221",
       "direction": "SOUTH",
       "start": "南港",
@@ -6909,6 +7099,45 @@
       ]
     },
     {
+      "trainNo": "1222",
+      "direction": "NORTH",
+      "start": "左營",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "左營",
+          "arrivalTime": "11:15",
+          "departureTime": "11:15"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "11:27",
+          "departureTime": "11:28"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "12:06",
+          "departureTime": "12:08"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "12:46",
+          "departureTime": "12:47"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "12:54",
+          "departureTime": "12:57"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "13:05",
+          "departureTime": "13:05"
+        }
+      ]
+    },
+    {
       "trainNo": "1225",
       "direction": "SOUTH",
       "start": "南港",
@@ -6944,6 +7173,45 @@
           "station": "左營",
           "arrivalTime": "14:30",
           "departureTime": "14:30"
+        }
+      ]
+    },
+    {
+      "trainNo": "1226",
+      "direction": "NORTH",
+      "start": "左營",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "左營",
+          "arrivalTime": "12:15",
+          "departureTime": "12:15"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "12:27",
+          "departureTime": "12:28"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "13:06",
+          "departureTime": "13:08"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "13:46",
+          "departureTime": "13:47"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "13:54",
+          "departureTime": "13:57"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "14:05",
+          "departureTime": "14:05"
         }
       ]
     },
@@ -7100,6 +7368,45 @@
           "station": "南港",
           "arrivalTime": "16:05",
           "departureTime": "16:05"
+        }
+      ]
+    },
+    {
+      "trainNo": "1237",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "左營",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "南港",
+          "arrivalTime": "15:40",
+          "departureTime": "15:40"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "15:48",
+          "departureTime": "15:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "15:58",
+          "departureTime": "15:59"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "16:38",
+          "departureTime": "16:40"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "17:17",
+          "departureTime": "17:18"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "17:30",
+          "departureTime": "17:30"
         }
       ]
     },
@@ -7416,45 +7723,6 @@
       ]
     },
     {
-      "trainNo": "1258",
-      "direction": "NORTH",
-      "start": "左營",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "左營",
-          "arrivalTime": "20:15",
-          "departureTime": "20:15"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "20:27",
-          "departureTime": "20:28"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "21:06",
-          "departureTime": "21:08"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "21:46",
-          "departureTime": "21:47"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "21:54",
-          "departureTime": "21:57"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "22:05",
-          "departureTime": "22:05"
-        }
-      ]
-    },
-    {
       "trainNo": "1264",
       "direction": "NORTH",
       "start": "左營",
@@ -7488,89 +7756,6 @@
         },
         {
           "station": "南港",
-          "arrivalTime": "23:30",
-          "departureTime": "23:30"
-        }
-      ]
-    },
-    {
-      "trainNo": "1269",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "左營",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "22:20",
-          "departureTime": "22:20"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "22:27",
-          "departureTime": "22:30"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "22:37",
-          "departureTime": "22:38"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "23:20",
-          "departureTime": "23:22"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "23:59",
-          "departureTime": "00:01"
-        },
-        {
-          "station": "左營",
-          "arrivalTime": "00:15",
-          "departureTime": "00:15"
-        }
-      ]
-    },
-    {
-      "trainNo": "1293",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "左營",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "21:35",
-          "departureTime": "21:35"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "21:43",
-          "departureTime": "21:46"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "21:53",
-          "departureTime": "21:54"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "22:34",
-          "departureTime": "22:36"
-        },
-        {
-          "station": "嘉義",
-          "arrivalTime": "22:59",
-          "departureTime": "23:01"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "23:17",
-          "departureTime": "23:18"
-        },
-        {
-          "station": "左營",
           "arrivalTime": "23:30",
           "departureTime": "23:30"
         }
@@ -7793,115 +7978,115 @@
       ]
     },
     {
-      "trainNo": "1319",
+      "trainNo": "1315",
       "direction": "SOUTH",
       "start": "南港",
       "end": "左營",
-      "freeCars": "9-12",
+      "freeCars": "10-12",
       "stops": [
         {
           "station": "南港",
-          "arrivalTime": "14:50",
-          "departureTime": "14:50"
+          "arrivalTime": "12:50",
+          "departureTime": "12:50"
         },
         {
           "station": "台北",
-          "arrivalTime": "14:58",
-          "departureTime": "15:01"
+          "arrivalTime": "12:58",
+          "departureTime": "13:01"
         },
         {
           "station": "桃園",
-          "arrivalTime": "15:18",
-          "departureTime": "15:20"
+          "arrivalTime": "13:18",
+          "departureTime": "13:20"
         },
         {
           "station": "台中",
-          "arrivalTime": "15:52",
-          "departureTime": "15:54"
+          "arrivalTime": "13:52",
+          "departureTime": "13:54"
         },
         {
           "station": "彰化",
-          "arrivalTime": "16:05",
-          "departureTime": "16:06"
+          "arrivalTime": "14:05",
+          "departureTime": "14:06"
         },
         {
           "station": "雲林",
-          "arrivalTime": "16:16",
-          "departureTime": "16:17"
+          "arrivalTime": "14:16",
+          "departureTime": "14:17"
         },
         {
           "station": "嘉義",
-          "arrivalTime": "16:28",
-          "departureTime": "16:29"
+          "arrivalTime": "14:28",
+          "departureTime": "14:29"
         },
         {
           "station": "台南",
-          "arrivalTime": "16:45",
-          "departureTime": "16:47"
+          "arrivalTime": "14:45",
+          "departureTime": "14:47"
         },
         {
           "station": "左營",
-          "arrivalTime": "17:00",
-          "departureTime": "17:00"
+          "arrivalTime": "15:00",
+          "departureTime": "15:00"
         }
       ]
     },
     {
-      "trainNo": "1321",
+      "trainNo": "1317",
       "direction": "SOUTH",
       "start": "南港",
       "end": "左營",
-      "freeCars": "9-12",
+      "freeCars": "10-12",
       "stops": [
         {
           "station": "南港",
-          "arrivalTime": "15:50",
-          "departureTime": "15:50"
+          "arrivalTime": "13:50",
+          "departureTime": "13:50"
         },
         {
           "station": "台北",
-          "arrivalTime": "15:58",
-          "departureTime": "16:01"
+          "arrivalTime": "13:58",
+          "departureTime": "14:01"
         },
         {
           "station": "桃園",
-          "arrivalTime": "16:18",
-          "departureTime": "16:20"
+          "arrivalTime": "14:18",
+          "departureTime": "14:20"
         },
         {
           "station": "台中",
-          "arrivalTime": "16:52",
-          "departureTime": "16:54"
+          "arrivalTime": "14:52",
+          "departureTime": "14:54"
         },
         {
           "station": "彰化",
-          "arrivalTime": "17:05",
-          "departureTime": "17:06"
+          "arrivalTime": "15:05",
+          "departureTime": "15:06"
         },
         {
           "station": "雲林",
-          "arrivalTime": "17:16",
-          "departureTime": "17:17"
+          "arrivalTime": "15:16",
+          "departureTime": "15:17"
         },
         {
           "station": "嘉義",
-          "arrivalTime": "17:28",
-          "departureTime": "17:29"
+          "arrivalTime": "15:28",
+          "departureTime": "15:29"
         },
         {
           "station": "台南",
-          "arrivalTime": "17:45",
-          "departureTime": "17:47"
+          "arrivalTime": "15:45",
+          "departureTime": "15:47"
         },
         {
           "station": "左營",
-          "arrivalTime": "18:00",
-          "departureTime": "18:00"
+          "arrivalTime": "16:00",
+          "departureTime": "16:00"
         }
       ]
     },
     {
-      "trainNo": "1322",
+      "trainNo": "1320",
       "direction": "NORTH",
       "start": "左營",
       "end": "南港",
@@ -7909,102 +8094,102 @@
       "stops": [
         {
           "station": "左營",
-          "arrivalTime": "16:45",
-          "departureTime": "16:45"
+          "arrivalTime": "15:45",
+          "departureTime": "15:45"
         },
         {
           "station": "台南",
-          "arrivalTime": "16:56",
-          "departureTime": "16:57"
+          "arrivalTime": "15:56",
+          "departureTime": "15:57"
         },
         {
           "station": "嘉義",
-          "arrivalTime": "17:17",
-          "departureTime": "17:19"
+          "arrivalTime": "16:17",
+          "departureTime": "16:19"
         },
         {
           "station": "雲林",
-          "arrivalTime": "17:30",
-          "departureTime": "17:31"
+          "arrivalTime": "16:30",
+          "departureTime": "16:31"
         },
         {
           "station": "彰化",
-          "arrivalTime": "17:40",
-          "departureTime": "17:41"
+          "arrivalTime": "16:40",
+          "departureTime": "16:41"
         },
         {
           "station": "台中",
-          "arrivalTime": "17:51",
-          "departureTime": "17:53"
+          "arrivalTime": "16:51",
+          "departureTime": "16:53"
         },
         {
           "station": "桃園",
-          "arrivalTime": "18:25",
-          "departureTime": "18:27"
+          "arrivalTime": "17:25",
+          "departureTime": "17:27"
         },
         {
           "station": "台北",
-          "arrivalTime": "18:44",
-          "departureTime": "18:47"
+          "arrivalTime": "17:44",
+          "departureTime": "17:47"
         },
         {
           "station": "南港",
-          "arrivalTime": "18:55",
-          "departureTime": "18:55"
+          "arrivalTime": "17:55",
+          "departureTime": "17:55"
         }
       ]
     },
     {
-      "trainNo": "1329",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "左營",
-      "freeCars": "1-3, 10-12",
+      "trainNo": "1328",
+      "direction": "NORTH",
+      "start": "左營",
+      "end": "南港",
+      "freeCars": "10-12",
       "stops": [
         {
-          "station": "南港",
-          "arrivalTime": "19:50",
-          "departureTime": "19:50"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "19:58",
-          "departureTime": "20:01"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "20:18",
-          "departureTime": "20:20"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "20:52",
-          "departureTime": "20:54"
-        },
-        {
-          "station": "彰化",
-          "arrivalTime": "21:05",
-          "departureTime": "21:06"
-        },
-        {
-          "station": "雲林",
-          "arrivalTime": "21:16",
-          "departureTime": "21:17"
-        },
-        {
-          "station": "嘉義",
-          "arrivalTime": "21:28",
-          "departureTime": "21:29"
+          "station": "左營",
+          "arrivalTime": "19:45",
+          "departureTime": "19:45"
         },
         {
           "station": "台南",
-          "arrivalTime": "21:45",
+          "arrivalTime": "19:56",
+          "departureTime": "19:57"
+        },
+        {
+          "station": "嘉義",
+          "arrivalTime": "20:17",
+          "departureTime": "20:19"
+        },
+        {
+          "station": "雲林",
+          "arrivalTime": "20:30",
+          "departureTime": "20:31"
+        },
+        {
+          "station": "彰化",
+          "arrivalTime": "20:40",
+          "departureTime": "20:41"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "20:51",
+          "departureTime": "20:53"
+        },
+        {
+          "station": "桃園",
+          "arrivalTime": "21:25",
+          "departureTime": "21:27"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "21:44",
           "departureTime": "21:47"
         },
         {
-          "station": "左營",
-          "arrivalTime": "22:00",
-          "departureTime": "22:00"
+          "station": "南港",
+          "arrivalTime": "21:55",
+          "departureTime": "21:55"
         }
       ]
     },
@@ -8130,7 +8315,7 @@
         },
         {
           "station": "苗栗",
-          "arrivalTime": "09:24",
+          "arrivalTime": "09:23",
           "departureTime": "09:25"
         },
         {
@@ -8159,7 +8344,7 @@
         },
         {
           "station": "新竹",
-          "arrivalTime": "07:42",
+          "arrivalTime": "07:43",
           "departureTime": "07:45"
         },
         {
@@ -8181,6 +8366,50 @@
           "station": "南港",
           "arrivalTime": "08:30",
           "departureTime": "08:30"
+        }
+      ]
+    },
+    {
+      "trainNo": "1513",
+      "direction": "SOUTH",
+      "start": "南港",
+      "end": "台中",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "南港",
+          "arrivalTime": "09:25",
+          "departureTime": "09:25"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "09:33",
+          "departureTime": "09:36"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "09:45",
+          "departureTime": "09:46"
+        },
+        {
+          "station": "桃園",
+          "arrivalTime": "09:59",
+          "departureTime": "10:01"
+        },
+        {
+          "station": "新竹",
+          "arrivalTime": "10:11",
+          "departureTime": "10:12"
+        },
+        {
+          "station": "苗栗",
+          "arrivalTime": "10:23",
+          "departureTime": "10:25"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "10:42",
+          "departureTime": "10:42"
         }
       ]
     },
@@ -8229,7 +8458,7 @@
       ]
     },
     {
-      "trainNo": "1525",
+      "trainNo": "1517",
       "direction": "SOUTH",
       "start": "南港",
       "end": "台中",
@@ -8237,38 +8466,126 @@
       "stops": [
         {
           "station": "南港",
-          "arrivalTime": "12:25",
-          "departureTime": "12:25"
+          "arrivalTime": "10:25",
+          "departureTime": "10:25"
         },
         {
           "station": "台北",
-          "arrivalTime": "12:33",
-          "departureTime": "12:36"
+          "arrivalTime": "10:33",
+          "departureTime": "10:36"
         },
         {
           "station": "板橋",
-          "arrivalTime": "12:45",
-          "departureTime": "12:46"
+          "arrivalTime": "10:45",
+          "departureTime": "10:46"
         },
         {
           "station": "桃園",
-          "arrivalTime": "12:59",
-          "departureTime": "13:01"
+          "arrivalTime": "10:59",
+          "departureTime": "11:01"
         },
         {
           "station": "新竹",
-          "arrivalTime": "13:11",
-          "departureTime": "13:12"
+          "arrivalTime": "11:11",
+          "departureTime": "11:12"
         },
         {
           "station": "苗栗",
-          "arrivalTime": "13:23",
-          "departureTime": "13:25"
+          "arrivalTime": "11:23",
+          "departureTime": "11:25"
         },
         {
           "station": "台中",
-          "arrivalTime": "13:42",
-          "departureTime": "13:42"
+          "arrivalTime": "11:42",
+          "departureTime": "11:42"
+        }
+      ]
+    },
+    {
+      "trainNo": "1518",
+      "direction": "NORTH",
+      "start": "台中",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "台中",
+          "arrivalTime": "09:04",
+          "departureTime": "09:04"
+        },
+        {
+          "station": "苗栗",
+          "arrivalTime": "09:22",
+          "departureTime": "09:24"
+        },
+        {
+          "station": "新竹",
+          "arrivalTime": "09:38",
+          "departureTime": "09:39"
+        },
+        {
+          "station": "桃園",
+          "arrivalTime": "09:49",
+          "departureTime": "09:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "10:04",
+          "departureTime": "10:05"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "10:13",
+          "departureTime": "10:16"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "10:25",
+          "departureTime": "10:25"
+        }
+      ]
+    },
+    {
+      "trainNo": "1526",
+      "direction": "NORTH",
+      "start": "台中",
+      "end": "南港",
+      "freeCars": "10-12",
+      "stops": [
+        {
+          "station": "台中",
+          "arrivalTime": "11:04",
+          "departureTime": "11:04"
+        },
+        {
+          "station": "苗栗",
+          "arrivalTime": "11:22",
+          "departureTime": "11:24"
+        },
+        {
+          "station": "新竹",
+          "arrivalTime": "11:38",
+          "departureTime": "11:39"
+        },
+        {
+          "station": "桃園",
+          "arrivalTime": "11:49",
+          "departureTime": "11:51"
+        },
+        {
+          "station": "板橋",
+          "arrivalTime": "12:04",
+          "departureTime": "12:05"
+        },
+        {
+          "station": "台北",
+          "arrivalTime": "12:13",
+          "departureTime": "12:16"
+        },
+        {
+          "station": "南港",
+          "arrivalTime": "12:25",
+          "departureTime": "12:25"
         }
       ]
     },
@@ -8317,50 +8634,6 @@
       ]
     },
     {
-      "trainNo": "1533",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "台中",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "14:25",
-          "departureTime": "14:25"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "14:33",
-          "departureTime": "14:36"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "14:45",
-          "departureTime": "14:46"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "14:59",
-          "departureTime": "15:01"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "15:11",
-          "departureTime": "15:12"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "15:23",
-          "departureTime": "15:25"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "15:42",
-          "departureTime": "15:42"
-        }
-      ]
-    },
-    {
       "trainNo": "1537",
       "direction": "SOUTH",
       "start": "南港",
@@ -8394,101 +8667,13 @@
         },
         {
           "station": "苗栗",
-          "arrivalTime": "16:24",
+          "arrivalTime": "16:23",
           "departureTime": "16:25"
         },
         {
           "station": "台中",
           "arrivalTime": "16:42",
           "departureTime": "16:42"
-        }
-      ]
-    },
-    {
-      "trainNo": "1538",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "14:04",
-          "departureTime": "14:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "14:22",
-          "departureTime": "14:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "14:38",
-          "departureTime": "14:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "14:49",
-          "departureTime": "14:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "15:04",
-          "departureTime": "15:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "15:13",
-          "departureTime": "15:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "15:25",
-          "departureTime": "15:25"
-        }
-      ]
-    },
-    {
-      "trainNo": "1542",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "15:04",
-          "departureTime": "15:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "15:22",
-          "departureTime": "15:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "15:38",
-          "departureTime": "15:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "15:49",
-          "departureTime": "15:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "16:04",
-          "departureTime": "16:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "16:13",
-          "departureTime": "16:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "16:25",
-          "departureTime": "16:25"
         }
       ]
     },
@@ -8625,320 +8810,56 @@
       ]
     },
     {
-      "trainNo": "1550",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "17:04",
-          "departureTime": "17:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "17:22",
-          "departureTime": "17:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "17:36",
-          "departureTime": "17:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "17:49",
-          "departureTime": "17:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "18:04",
-          "departureTime": "18:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "18:13",
-          "departureTime": "18:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "18:25",
-          "departureTime": "18:25"
-        }
-      ]
-    },
-    {
-      "trainNo": "1554",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "18:04",
-          "departureTime": "18:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "18:22",
-          "departureTime": "18:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "18:38",
-          "departureTime": "18:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "18:49",
-          "departureTime": "18:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "19:04",
-          "departureTime": "19:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "19:13",
-          "departureTime": "19:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "19:25",
-          "departureTime": "19:25"
-        }
-      ]
-    },
-    {
-      "trainNo": "1557",
+      "trainNo": "1607",
       "direction": "SOUTH",
       "start": "南港",
-      "end": "台中",
+      "end": "左營",
       "freeCars": "10-12",
       "stops": [
         {
           "station": "南港",
-          "arrivalTime": "20:25",
-          "departureTime": "20:25"
+          "arrivalTime": "07:10",
+          "departureTime": "07:10"
         },
         {
           "station": "台北",
-          "arrivalTime": "20:33",
-          "departureTime": "20:36"
+          "arrivalTime": "07:18",
+          "departureTime": "07:21"
         },
         {
           "station": "板橋",
-          "arrivalTime": "20:45",
-          "departureTime": "20:46"
+          "arrivalTime": "07:28",
+          "departureTime": "07:29"
         },
         {
           "station": "桃園",
-          "arrivalTime": "20:59",
-          "departureTime": "21:01"
+          "arrivalTime": "07:41",
+          "departureTime": "07:43"
         },
         {
           "station": "新竹",
-          "arrivalTime": "21:11",
-          "departureTime": "21:12"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "21:23",
-          "departureTime": "21:25"
+          "arrivalTime": "07:53",
+          "departureTime": "07:56"
         },
         {
           "station": "台中",
-          "arrivalTime": "21:42",
-          "departureTime": "21:42"
-        }
-      ]
-    },
-    {
-      "trainNo": "1558",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "19:04",
-          "departureTime": "19:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "19:22",
-          "departureTime": "19:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "19:38",
-          "departureTime": "19:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "19:49",
-          "departureTime": "19:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "20:04",
-          "departureTime": "20:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "20:13",
-          "departureTime": "20:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "20:25",
-          "departureTime": "20:25"
-        }
-      ]
-    },
-    {
-      "trainNo": "1563",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "台中",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "21:55",
-          "departureTime": "21:55"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "22:02",
-          "departureTime": "22:05"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "22:13",
-          "departureTime": "22:14"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "22:26",
-          "departureTime": "22:28"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "22:38",
-          "departureTime": "22:39"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "22:50",
-          "departureTime": "22:52"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "23:10",
-          "departureTime": "23:10"
-        }
-      ]
-    },
-    {
-      "trainNo": "1566",
-      "direction": "NORTH",
-      "start": "台中",
-      "end": "南港",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台中",
-          "arrivalTime": "21:04",
-          "departureTime": "21:04"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "21:22",
-          "departureTime": "21:24"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "21:38",
-          "departureTime": "21:39"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "21:49",
-          "departureTime": "21:51"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "22:04",
-          "departureTime": "22:05"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "22:13",
-          "departureTime": "22:16"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "22:25",
-          "departureTime": "22:25"
-        }
-      ]
-    },
-    {
-      "trainNo": "1602",
-      "direction": "NORTH",
-      "start": "左營",
-      "end": "南港",
-      "freeCars": "9-12",
-      "stops": [
-        {
-          "station": "左營",
-          "arrivalTime": "06:40",
-          "departureTime": "06:40"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "06:52",
-          "departureTime": "06:53"
+          "arrivalTime": "08:23",
+          "departureTime": "08:25"
         },
         {
           "station": "嘉義",
-          "arrivalTime": "07:10",
-          "departureTime": "07:12"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "07:38",
-          "departureTime": "07:40"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "08:03",
-          "departureTime": "08:05"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "08:16",
-          "departureTime": "08:18"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "08:30",
-          "departureTime": "08:31"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "08:39",
-          "departureTime": "08:42"
-        },
-        {
-          "station": "南港",
-          "arrivalTime": "08:50",
+          "arrivalTime": "08:48",
           "departureTime": "08:50"
+        },
+        {
+          "station": "台南",
+          "arrivalTime": "09:06",
+          "departureTime": "09:07"
+        },
+        {
+          "station": "左營",
+          "arrivalTime": "09:20",
+          "departureTime": "09:20"
         }
       ]
     },
@@ -9267,60 +9188,6 @@
       ]
     },
     {
-      "trainNo": "1697",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "左營",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "22:25",
-          "departureTime": "22:25"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "22:33",
-          "departureTime": "22:36"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "22:43",
-          "departureTime": "22:44"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "22:56",
-          "departureTime": "22:58"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "23:09",
-          "departureTime": "23:10"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "23:34",
-          "departureTime": "23:36"
-        },
-        {
-          "station": "嘉義",
-          "arrivalTime": "23:58",
-          "departureTime": "23:59"
-        },
-        {
-          "station": "台南",
-          "arrivalTime": "00:16",
-          "departureTime": "00:17"
-        },
-        {
-          "station": "左營",
-          "arrivalTime": "00:30",
-          "departureTime": "00:30"
-        }
-      ]
-    },
-    {
       "trainNo": "1985",
       "direction": "SOUTH",
       "start": "南港",
@@ -9390,128 +9257,6 @@
           "station": "台中",
           "arrivalTime": "17:42",
           "departureTime": "17:42"
-        }
-      ]
-    },
-    {
-      "trainNo": "3545",
-      "direction": "SOUTH",
-      "start": "台北",
-      "end": "台中",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台北",
-          "arrivalTime": "17:36",
-          "departureTime": "17:36"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "17:45",
-          "departureTime": "17:46"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "17:59",
-          "departureTime": "18:01"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "18:11",
-          "departureTime": "18:12"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "18:23",
-          "departureTime": "18:25"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "18:42",
-          "departureTime": "18:42"
-        }
-      ]
-    },
-    {
-      "trainNo": "3553",
-      "direction": "SOUTH",
-      "start": "台北",
-      "end": "台中",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "台北",
-          "arrivalTime": "19:36",
-          "departureTime": "19:36"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "19:45",
-          "departureTime": "19:46"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "19:59",
-          "departureTime": "20:01"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "20:11",
-          "departureTime": "20:12"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "20:23",
-          "departureTime": "20:25"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "20:42",
-          "departureTime": "20:42"
-        }
-      ]
-    },
-    {
-      "trainNo": "5525",
-      "direction": "SOUTH",
-      "start": "南港",
-      "end": "台中",
-      "freeCars": "10-12",
-      "stops": [
-        {
-          "station": "南港",
-          "arrivalTime": "18:15",
-          "departureTime": "18:15"
-        },
-        {
-          "station": "台北",
-          "arrivalTime": "18:22",
-          "departureTime": "18:26"
-        },
-        {
-          "station": "板橋",
-          "arrivalTime": "18:33",
-          "departureTime": "18:35"
-        },
-        {
-          "station": "桃園",
-          "arrivalTime": "18:47",
-          "departureTime": "18:50"
-        },
-        {
-          "station": "新竹",
-          "arrivalTime": "19:01",
-          "departureTime": "19:02"
-        },
-        {
-          "station": "苗栗",
-          "arrivalTime": "19:12",
-          "departureTime": "19:13"
-        },
-        {
-          "station": "台中",
-          "arrivalTime": "19:30",
-          "departureTime": "19:30"
         }
       ]
     }
