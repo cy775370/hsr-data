@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28 05:40:42",
-  "totalFeeders": 1105,
+  "updatedAt": "2026-12-28 16:00:06",
+  "totalFeeders": 1109,
   "feeders": [
     {
       "trainNo": "自強 101",
@@ -657,7 +657,7 @@
       "destinationStation": "苗栗",
       "departureTime": "13:46",
       "arrivalTime": "13:51",
-      "delayMinutes": 3,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -681,7 +681,7 @@
       "destinationStation": "豐富",
       "departureTime": "13:36",
       "arrivalTime": "13:45",
-      "delayMinutes": 3,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -869,7 +869,7 @@
       "destinationStation": "苗栗",
       "departureTime": "15:41",
       "arrivalTime": "15:47",
-      "delayMinutes": 2,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -893,7 +893,7 @@
       "destinationStation": "豐富",
       "departureTime": "15:29",
       "arrivalTime": "15:39",
-      "delayMinutes": 2,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -975,7 +975,7 @@
       "destinationStation": "苗栗",
       "departureTime": "16:44",
       "arrivalTime": "16:49",
-      "delayMinutes": 2,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -999,7 +999,7 @@
       "destinationStation": "豐富",
       "departureTime": "16:34",
       "arrivalTime": "16:43",
-      "delayMinutes": 2,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -1028,7 +1028,7 @@
       "destinationStation": "豐富",
       "departureTime": "12:11",
       "arrivalTime": "12:15",
-      "delayMinutes": 19,
+      "delayMinutes": 0,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -1052,7 +1052,7 @@
       "destinationStation": "竹南",
       "departureTime": "12:16",
       "arrivalTime": "12:26",
-      "delayMinutes": 19,
+      "delayMinutes": 0,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -1778,20 +1778,20 @@
       "mode": "TO_CITY",
       "originStation": "豐富",
       "destinationStation": "苗栗",
-      "departureTime": "23:47",
-      "arrivalTime": "23:52",
+      "departureTime": "23:51",
+      "arrivalTime": "23:56",
       "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
           "station": "苗栗",
-          "arrivalTime": "23:52",
-          "departureTime": "23:52"
+          "arrivalTime": "23:56",
+          "departureTime": "23:56"
         },
         {
           "station": "豐富",
-          "arrivalTime": "23:46",
-          "departureTime": "23:47"
+          "arrivalTime": "23:50",
+          "departureTime": "23:51"
         }
       ]
     },
@@ -1802,25 +1802,25 @@
       "mode": "TO_HSR",
       "originStation": "竹南",
       "destinationStation": "豐富",
-      "departureTime": "23:37",
-      "arrivalTime": "23:46",
+      "departureTime": "23:41",
+      "arrivalTime": "23:50",
       "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
           "station": "造橋",
-          "arrivalTime": "23:41",
-          "departureTime": "23:42"
+          "arrivalTime": "23:45",
+          "departureTime": "23:46"
         },
         {
           "station": "竹南",
-          "arrivalTime": "23:36",
-          "departureTime": "23:37"
+          "arrivalTime": "23:39",
+          "departureTime": "23:41"
         },
         {
           "station": "豐富",
-          "arrivalTime": "23:46",
-          "departureTime": "23:47"
+          "arrivalTime": "23:50",
+          "departureTime": "23:51"
         }
       ]
     },
@@ -2131,40 +2131,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "06:58",
-      "arrivalTime": "07:17",
+      "departureTime": "07:07",
+      "arrivalTime": "07:26",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "07:02",
-          "departureTime": "07:03"
+          "arrivalTime": "07:11",
+          "departureTime": "07:12"
         },
         {
           "station": "新莊",
-          "arrivalTime": "07:05",
-          "departureTime": "07:05"
+          "arrivalTime": "07:14",
+          "departureTime": "07:14"
         },
         {
           "station": "千甲",
-          "arrivalTime": "07:08",
-          "departureTime": "07:09"
+          "arrivalTime": "07:17",
+          "departureTime": "07:18"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "07:12",
-          "departureTime": "07:13"
+          "arrivalTime": "07:21",
+          "departureTime": "07:22"
         },
         {
           "station": "新竹",
-          "arrivalTime": "07:17",
-          "departureTime": "07:17"
+          "arrivalTime": "07:26",
+          "departureTime": "07:26"
         },
         {
           "station": "六家",
-          "arrivalTime": "06:58",
-          "departureTime": "06:58"
+          "arrivalTime": "07:07",
+          "departureTime": "07:07"
         }
       ]
     },
@@ -2219,40 +2219,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "07:18",
-      "arrivalTime": "07:37",
+      "departureTime": "07:20",
+      "arrivalTime": "07:40",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "07:22",
-          "departureTime": "07:23"
-        },
-        {
-          "station": "新莊",
-          "arrivalTime": "07:25",
+          "arrivalTime": "07:24",
           "departureTime": "07:25"
         },
         {
+          "station": "新莊",
+          "arrivalTime": "07:27",
+          "departureTime": "07:27"
+        },
+        {
           "station": "千甲",
-          "arrivalTime": "07:28",
-          "departureTime": "07:29"
+          "arrivalTime": "07:30",
+          "departureTime": "07:31"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "07:32",
-          "departureTime": "07:33"
+          "arrivalTime": "07:34",
+          "departureTime": "07:36"
         },
         {
           "station": "新竹",
-          "arrivalTime": "07:37",
-          "departureTime": "07:37"
+          "arrivalTime": "07:40",
+          "departureTime": "07:40"
         },
         {
           "station": "六家",
-          "arrivalTime": "07:18",
-          "departureTime": "07:18"
+          "arrivalTime": "07:20",
+          "departureTime": "07:20"
         }
       ]
     },
@@ -2351,40 +2351,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "07:30",
-      "arrivalTime": "07:51",
+      "departureTime": "07:34",
+      "arrivalTime": "07:53",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "07:44",
-          "departureTime": "07:46"
+          "arrivalTime": "07:47",
+          "departureTime": "07:48"
         },
         {
           "station": "新莊",
-          "arrivalTime": "07:41",
-          "departureTime": "07:42"
+          "arrivalTime": "07:45",
+          "departureTime": "07:45"
         },
         {
           "station": "千甲",
-          "arrivalTime": "07:37",
-          "departureTime": "07:37"
+          "arrivalTime": "07:41",
+          "departureTime": "07:41"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "07:33",
-          "departureTime": "07:34"
+          "arrivalTime": "07:37",
+          "departureTime": "07:38"
         },
         {
           "station": "新竹",
-          "arrivalTime": "07:30",
-          "departureTime": "07:30"
+          "arrivalTime": "07:34",
+          "departureTime": "07:34"
         },
         {
           "station": "六家",
-          "arrivalTime": "07:51",
-          "departureTime": "07:51"
+          "arrivalTime": "07:53",
+          "departureTime": "07:53"
         }
       ]
     },
@@ -2571,40 +2571,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "09:17",
-      "arrivalTime": "09:36",
+      "departureTime": "09:29",
+      "arrivalTime": "09:48",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "09:21",
-          "departureTime": "09:22"
+          "arrivalTime": "09:33",
+          "departureTime": "09:34"
         },
         {
           "station": "新莊",
-          "arrivalTime": "09:24",
-          "departureTime": "09:24"
-        },
-        {
-          "station": "千甲",
-          "arrivalTime": "09:27",
-          "departureTime": "09:28"
-        },
-        {
-          "station": "北新竹",
-          "arrivalTime": "09:31",
-          "departureTime": "09:32"
-        },
-        {
-          "station": "新竹",
           "arrivalTime": "09:36",
           "departureTime": "09:36"
         },
         {
+          "station": "千甲",
+          "arrivalTime": "09:39",
+          "departureTime": "09:40"
+        },
+        {
+          "station": "北新竹",
+          "arrivalTime": "09:43",
+          "departureTime": "09:44"
+        },
+        {
+          "station": "新竹",
+          "arrivalTime": "09:48",
+          "departureTime": "09:48"
+        },
+        {
           "station": "六家",
-          "arrivalTime": "09:17",
-          "departureTime": "09:17"
+          "arrivalTime": "09:29",
+          "departureTime": "09:29"
         }
       ]
     },
@@ -2791,40 +2791,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "09:55",
-      "arrivalTime": "10:14",
+      "departureTime": "09:56",
+      "arrivalTime": "10:15",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "10:08",
-          "departureTime": "10:09"
+          "arrivalTime": "10:09",
+          "departureTime": "10:10"
         },
         {
           "station": "新莊",
-          "arrivalTime": "10:06",
-          "departureTime": "10:06"
+          "arrivalTime": "10:07",
+          "departureTime": "10:07"
         },
         {
           "station": "千甲",
-          "arrivalTime": "10:02",
-          "departureTime": "10:02"
+          "arrivalTime": "10:03",
+          "departureTime": "10:03"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "09:58",
-          "departureTime": "09:59"
+          "arrivalTime": "09:59",
+          "departureTime": "10:00"
         },
         {
           "station": "新竹",
-          "arrivalTime": "09:55",
-          "departureTime": "09:55"
+          "arrivalTime": "09:56",
+          "departureTime": "09:56"
         },
         {
           "station": "六家",
-          "arrivalTime": "10:14",
-          "departureTime": "10:14"
+          "arrivalTime": "10:15",
+          "departureTime": "10:15"
         }
       ]
     },
@@ -3803,40 +3803,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "16:35",
-      "arrivalTime": "16:54",
+      "departureTime": "16:29",
+      "arrivalTime": "16:48",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
+          "arrivalTime": "16:33",
+          "departureTime": "16:34"
+        },
+        {
+          "station": "新莊",
+          "arrivalTime": "16:36",
+          "departureTime": "16:36"
+        },
+        {
+          "station": "千甲",
           "arrivalTime": "16:39",
           "departureTime": "16:40"
         },
         {
-          "station": "新莊",
-          "arrivalTime": "16:42",
-          "departureTime": "16:42"
-        },
-        {
-          "station": "千甲",
-          "arrivalTime": "16:45",
-          "departureTime": "16:46"
-        },
-        {
           "station": "北新竹",
-          "arrivalTime": "16:49",
-          "departureTime": "16:50"
+          "arrivalTime": "16:43",
+          "departureTime": "16:44"
         },
         {
           "station": "新竹",
-          "arrivalTime": "16:54",
-          "departureTime": "16:54"
+          "arrivalTime": "16:48",
+          "departureTime": "16:48"
         },
         {
           "station": "六家",
-          "arrivalTime": "16:35",
-          "departureTime": "16:35"
+          "arrivalTime": "16:29",
+          "departureTime": "16:29"
         }
       ]
     },
@@ -3891,40 +3891,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "17:00",
-      "arrivalTime": "17:19",
+      "departureTime": "17:01",
+      "arrivalTime": "17:20",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "17:04",
-          "departureTime": "17:05"
+          "arrivalTime": "17:05",
+          "departureTime": "17:06"
         },
         {
           "station": "新莊",
-          "arrivalTime": "17:07",
-          "departureTime": "17:07"
+          "arrivalTime": "17:08",
+          "departureTime": "17:08"
         },
         {
           "station": "千甲",
-          "arrivalTime": "17:10",
-          "departureTime": "17:11"
+          "arrivalTime": "17:11",
+          "departureTime": "17:12"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "17:14",
-          "departureTime": "17:15"
+          "arrivalTime": "17:15",
+          "departureTime": "17:16"
         },
         {
           "station": "新竹",
-          "arrivalTime": "17:19",
-          "departureTime": "17:19"
+          "arrivalTime": "17:20",
+          "departureTime": "17:20"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:00",
-          "departureTime": "17:00"
+          "arrivalTime": "17:01",
+          "departureTime": "17:01"
         }
       ]
     },
@@ -3979,40 +3979,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "17:35",
-      "arrivalTime": "17:54",
+      "departureTime": "17:29",
+      "arrivalTime": "17:48",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
+          "arrivalTime": "17:33",
+          "departureTime": "17:34"
+        },
+        {
+          "station": "新莊",
+          "arrivalTime": "17:36",
+          "departureTime": "17:36"
+        },
+        {
+          "station": "千甲",
           "arrivalTime": "17:39",
           "departureTime": "17:40"
         },
         {
-          "station": "新莊",
-          "arrivalTime": "17:42",
-          "departureTime": "17:42"
-        },
-        {
-          "station": "千甲",
-          "arrivalTime": "17:45",
-          "departureTime": "17:46"
-        },
-        {
           "station": "北新竹",
-          "arrivalTime": "17:49",
-          "departureTime": "17:50"
+          "arrivalTime": "17:43",
+          "departureTime": "17:44"
         },
         {
           "station": "新竹",
-          "arrivalTime": "17:54",
-          "departureTime": "17:54"
+          "arrivalTime": "17:48",
+          "departureTime": "17:48"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:35",
-          "departureTime": "17:35"
+          "arrivalTime": "17:29",
+          "departureTime": "17:29"
         }
       ]
     },
@@ -4023,40 +4023,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "17:07",
-      "arrivalTime": "17:26",
+      "departureTime": "16:56",
+      "arrivalTime": "17:15",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "17:20",
-          "departureTime": "17:21"
+          "arrivalTime": "17:09",
+          "departureTime": "17:10"
         },
         {
           "station": "新莊",
-          "arrivalTime": "17:18",
-          "departureTime": "17:18"
-        },
-        {
-          "station": "千甲",
-          "arrivalTime": "17:14",
-          "departureTime": "17:14"
-        },
-        {
-          "station": "北新竹",
-          "arrivalTime": "17:10",
-          "departureTime": "17:11"
-        },
-        {
-          "station": "新竹",
           "arrivalTime": "17:07",
           "departureTime": "17:07"
         },
         {
+          "station": "千甲",
+          "arrivalTime": "17:03",
+          "departureTime": "17:03"
+        },
+        {
+          "station": "北新竹",
+          "arrivalTime": "16:59",
+          "departureTime": "17:00"
+        },
+        {
+          "station": "新竹",
+          "arrivalTime": "16:56",
+          "departureTime": "16:56"
+        },
+        {
           "station": "六家",
-          "arrivalTime": "17:26",
-          "departureTime": "17:26"
+          "arrivalTime": "17:15",
+          "departureTime": "17:15"
         }
       ]
     },
@@ -4067,40 +4067,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "17:55",
-      "arrivalTime": "18:14",
+      "departureTime": "18:02",
+      "arrivalTime": "18:21",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "17:59",
-          "departureTime": "18:00"
+          "arrivalTime": "18:06",
+          "departureTime": "18:07"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:02",
-          "departureTime": "18:02"
+          "arrivalTime": "18:09",
+          "departureTime": "18:09"
         },
         {
           "station": "千甲",
-          "arrivalTime": "18:05",
-          "departureTime": "18:06"
+          "arrivalTime": "18:12",
+          "departureTime": "18:13"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "18:09",
-          "departureTime": "18:10"
+          "arrivalTime": "18:16",
+          "departureTime": "18:17"
         },
         {
           "station": "新竹",
-          "arrivalTime": "18:14",
-          "departureTime": "18:14"
+          "arrivalTime": "18:21",
+          "departureTime": "18:21"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:55",
-          "departureTime": "17:55"
+          "arrivalTime": "18:02",
+          "departureTime": "18:02"
         }
       ]
     },
@@ -4111,40 +4111,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "17:27",
-      "arrivalTime": "17:46",
+      "departureTime": "17:29",
+      "arrivalTime": "17:48",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "17:40",
-          "departureTime": "17:41"
+          "arrivalTime": "17:42",
+          "departureTime": "17:43"
         },
         {
           "station": "新莊",
-          "arrivalTime": "17:38",
-          "departureTime": "17:38"
+          "arrivalTime": "17:40",
+          "departureTime": "17:40"
         },
         {
           "station": "千甲",
-          "arrivalTime": "17:34",
-          "departureTime": "17:34"
+          "arrivalTime": "17:36",
+          "departureTime": "17:36"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "17:30",
-          "departureTime": "17:31"
+          "arrivalTime": "17:32",
+          "departureTime": "17:33"
         },
         {
           "station": "新竹",
-          "arrivalTime": "17:27",
-          "departureTime": "17:27"
+          "arrivalTime": "17:29",
+          "departureTime": "17:29"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:46",
-          "departureTime": "17:46"
+          "arrivalTime": "17:48",
+          "departureTime": "17:48"
         }
       ]
     },
@@ -4155,40 +4155,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "18:33",
-      "arrivalTime": "18:52",
+      "departureTime": "18:29",
+      "arrivalTime": "18:48",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:37",
-          "departureTime": "18:38"
+          "arrivalTime": "18:33",
+          "departureTime": "18:34"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:40",
-          "departureTime": "18:40"
+          "arrivalTime": "18:36",
+          "departureTime": "18:36"
         },
         {
           "station": "千甲",
+          "arrivalTime": "18:39",
+          "departureTime": "18:40"
+        },
+        {
+          "station": "北新竹",
           "arrivalTime": "18:43",
           "departureTime": "18:44"
         },
         {
-          "station": "北新竹",
-          "arrivalTime": "18:47",
+          "station": "新竹",
+          "arrivalTime": "18:48",
           "departureTime": "18:48"
         },
         {
-          "station": "新竹",
-          "arrivalTime": "18:52",
-          "departureTime": "18:52"
-        },
-        {
           "station": "六家",
-          "arrivalTime": "18:33",
-          "departureTime": "18:33"
+          "arrivalTime": "18:29",
+          "departureTime": "18:29"
         }
       ]
     },
@@ -4199,40 +4199,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "18:05",
-      "arrivalTime": "18:24",
+      "departureTime": "17:56",
+      "arrivalTime": "18:15",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:18",
-          "departureTime": "18:19"
+          "arrivalTime": "18:09",
+          "departureTime": "18:10"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:16",
-          "departureTime": "18:16"
+          "arrivalTime": "18:07",
+          "departureTime": "18:07"
         },
         {
           "station": "千甲",
-          "arrivalTime": "18:12",
-          "departureTime": "18:12"
+          "arrivalTime": "18:03",
+          "departureTime": "18:03"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "18:08",
-          "departureTime": "18:09"
+          "arrivalTime": "17:59",
+          "departureTime": "18:00"
         },
         {
           "station": "新竹",
-          "arrivalTime": "18:05",
-          "departureTime": "18:05"
+          "arrivalTime": "17:56",
+          "departureTime": "17:56"
         },
         {
           "station": "六家",
-          "arrivalTime": "18:24",
-          "departureTime": "18:24"
+          "arrivalTime": "18:15",
+          "departureTime": "18:15"
         }
       ]
     },
@@ -4243,40 +4243,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "18:55",
-      "arrivalTime": "19:14",
+      "departureTime": "19:02",
+      "arrivalTime": "19:21",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:59",
-          "departureTime": "19:00"
+          "arrivalTime": "19:06",
+          "departureTime": "19:07"
         },
         {
           "station": "新莊",
-          "arrivalTime": "19:02",
-          "departureTime": "19:02"
+          "arrivalTime": "19:09",
+          "departureTime": "19:09"
         },
         {
           "station": "千甲",
-          "arrivalTime": "19:05",
-          "departureTime": "19:06"
+          "arrivalTime": "19:12",
+          "departureTime": "19:13"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "19:09",
-          "departureTime": "19:10"
+          "arrivalTime": "19:16",
+          "departureTime": "19:17"
         },
         {
           "station": "新竹",
-          "arrivalTime": "19:14",
-          "departureTime": "19:14"
+          "arrivalTime": "19:21",
+          "departureTime": "19:21"
         },
         {
           "station": "六家",
-          "arrivalTime": "18:55",
-          "departureTime": "18:55"
+          "arrivalTime": "19:02",
+          "departureTime": "19:02"
         }
       ]
     },
@@ -4287,40 +4287,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "18:27",
-      "arrivalTime": "18:46",
+      "departureTime": "18:29",
+      "arrivalTime": "18:48",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:40",
-          "departureTime": "18:41"
+          "arrivalTime": "18:42",
+          "departureTime": "18:43"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:38",
-          "departureTime": "18:38"
+          "arrivalTime": "18:40",
+          "departureTime": "18:40"
         },
         {
           "station": "千甲",
-          "arrivalTime": "18:34",
-          "departureTime": "18:34"
+          "arrivalTime": "18:36",
+          "departureTime": "18:36"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "18:30",
-          "departureTime": "18:31"
+          "arrivalTime": "18:32",
+          "departureTime": "18:33"
         },
         {
           "station": "新竹",
-          "arrivalTime": "18:27",
-          "departureTime": "18:27"
+          "arrivalTime": "18:29",
+          "departureTime": "18:29"
         },
         {
           "station": "六家",
-          "arrivalTime": "18:46",
-          "departureTime": "18:46"
+          "arrivalTime": "18:48",
+          "departureTime": "18:48"
         }
       ]
     },
@@ -4375,40 +4375,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "19:02",
-      "arrivalTime": "19:21",
+      "departureTime": "18:56",
+      "arrivalTime": "19:15",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "19:15",
-          "departureTime": "19:16"
+          "arrivalTime": "19:09",
+          "departureTime": "19:10"
         },
         {
           "station": "新莊",
-          "arrivalTime": "19:13",
-          "departureTime": "19:13"
+          "arrivalTime": "19:07",
+          "departureTime": "19:07"
         },
         {
           "station": "千甲",
-          "arrivalTime": "19:09",
-          "departureTime": "19:09"
+          "arrivalTime": "19:03",
+          "departureTime": "19:03"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "19:05",
-          "departureTime": "19:06"
+          "arrivalTime": "18:59",
+          "departureTime": "19:00"
         },
         {
           "station": "新竹",
-          "arrivalTime": "19:02",
-          "departureTime": "19:02"
+          "arrivalTime": "18:56",
+          "departureTime": "18:56"
         },
         {
           "station": "六家",
-          "arrivalTime": "19:21",
-          "departureTime": "19:21"
+          "arrivalTime": "19:15",
+          "departureTime": "19:15"
         }
       ]
     },
@@ -4463,40 +4463,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "19:27",
-      "arrivalTime": "19:46",
+      "departureTime": "19:29",
+      "arrivalTime": "19:48",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "19:40",
-          "departureTime": "19:41"
+          "arrivalTime": "19:42",
+          "departureTime": "19:43"
         },
         {
           "station": "新莊",
-          "arrivalTime": "19:38",
-          "departureTime": "19:38"
+          "arrivalTime": "19:40",
+          "departureTime": "19:40"
         },
         {
           "station": "千甲",
-          "arrivalTime": "19:34",
-          "departureTime": "19:34"
+          "arrivalTime": "19:36",
+          "departureTime": "19:36"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "19:30",
-          "departureTime": "19:31"
+          "arrivalTime": "19:32",
+          "departureTime": "19:33"
         },
         {
           "station": "新竹",
-          "arrivalTime": "19:27",
-          "departureTime": "19:27"
+          "arrivalTime": "19:29",
+          "departureTime": "19:29"
         },
         {
           "station": "六家",
-          "arrivalTime": "19:46",
-          "departureTime": "19:46"
+          "arrivalTime": "19:48",
+          "departureTime": "19:48"
         }
       ]
     },
@@ -4507,40 +4507,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "20:32",
-      "arrivalTime": "20:51",
+      "departureTime": "20:29",
+      "arrivalTime": "20:48",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "20:36",
-          "departureTime": "20:37"
+          "arrivalTime": "20:33",
+          "departureTime": "20:34"
         },
         {
           "station": "新莊",
-          "arrivalTime": "20:39",
-          "departureTime": "20:39"
+          "arrivalTime": "20:36",
+          "departureTime": "20:36"
         },
         {
           "station": "千甲",
-          "arrivalTime": "20:42",
-          "departureTime": "20:43"
+          "arrivalTime": "20:39",
+          "departureTime": "20:40"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "20:46",
-          "departureTime": "20:47"
+          "arrivalTime": "20:43",
+          "departureTime": "20:44"
         },
         {
           "station": "新竹",
-          "arrivalTime": "20:51",
-          "departureTime": "20:51"
+          "arrivalTime": "20:48",
+          "departureTime": "20:48"
         },
         {
           "station": "六家",
-          "arrivalTime": "20:32",
-          "departureTime": "20:32"
+          "arrivalTime": "20:29",
+          "departureTime": "20:29"
         }
       ]
     },
@@ -5299,29 +5299,29 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "09:41",
+      "departureTime": "09:42",
       "arrivalTime": "10:02",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "09:45",
-          "departureTime": "09:46"
+          "arrivalTime": "09:46",
+          "departureTime": "09:47"
         },
         {
           "station": "新莊",
-          "arrivalTime": "09:48",
-          "departureTime": "09:49"
+          "arrivalTime": "09:49",
+          "departureTime": "09:50"
         },
         {
           "station": "千甲",
-          "arrivalTime": "09:52",
-          "departureTime": "09:53"
+          "arrivalTime": "09:53",
+          "departureTime": "09:54"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "09:56",
+          "arrivalTime": "09:57",
           "departureTime": "09:58"
         },
         {
@@ -5331,8 +5331,8 @@
         },
         {
           "station": "六家",
-          "arrivalTime": "09:41",
-          "departureTime": "09:41"
+          "arrivalTime": "09:42",
+          "departureTime": "09:42"
         }
       ]
     },
@@ -5387,40 +5387,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "17:15",
-      "arrivalTime": "17:34",
+      "departureTime": "17:43",
+      "arrivalTime": "18:02",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "17:19",
-          "departureTime": "17:20"
+          "arrivalTime": "17:47",
+          "departureTime": "17:48"
         },
         {
           "station": "新莊",
-          "arrivalTime": "17:22",
-          "departureTime": "17:22"
+          "arrivalTime": "17:50",
+          "departureTime": "17:50"
         },
         {
           "station": "千甲",
-          "arrivalTime": "17:26",
-          "departureTime": "17:26"
+          "arrivalTime": "17:54",
+          "departureTime": "17:54"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "17:29",
-          "departureTime": "17:30"
+          "arrivalTime": "17:57",
+          "departureTime": "17:58"
         },
         {
           "station": "新竹",
-          "arrivalTime": "17:34",
-          "departureTime": "17:34"
+          "arrivalTime": "18:02",
+          "departureTime": "18:02"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:15",
-          "departureTime": "17:15"
+          "arrivalTime": "17:43",
+          "departureTime": "17:43"
         }
       ]
     },
@@ -5431,40 +5431,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "16:45",
-      "arrivalTime": "17:04",
+      "departureTime": "17:14",
+      "arrivalTime": "17:34",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "16:58",
-          "departureTime": "16:59"
+          "arrivalTime": "17:28",
+          "departureTime": "17:29"
         },
         {
           "station": "新莊",
-          "arrivalTime": "16:56",
-          "departureTime": "16:56"
+          "arrivalTime": "17:25",
+          "departureTime": "17:26"
         },
         {
           "station": "千甲",
-          "arrivalTime": "16:52",
-          "departureTime": "16:52"
+          "arrivalTime": "17:21",
+          "departureTime": "17:21"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "16:48",
-          "departureTime": "16:49"
+          "arrivalTime": "17:17",
+          "departureTime": "17:18"
         },
         {
           "station": "新竹",
-          "arrivalTime": "16:45",
-          "departureTime": "16:45"
+          "arrivalTime": "17:14",
+          "departureTime": "17:14"
         },
         {
           "station": "六家",
-          "arrivalTime": "17:04",
-          "departureTime": "17:04"
+          "arrivalTime": "17:34",
+          "departureTime": "17:34"
         }
       ]
     },
@@ -5475,40 +5475,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "18:15",
-      "arrivalTime": "18:34",
+      "departureTime": "18:42",
+      "arrivalTime": "19:02",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:19",
-          "departureTime": "18:20"
+          "arrivalTime": "18:46",
+          "departureTime": "18:47"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:22",
-          "departureTime": "18:22"
+          "arrivalTime": "18:49",
+          "departureTime": "18:49"
         },
         {
           "station": "千甲",
-          "arrivalTime": "18:26",
-          "departureTime": "18:26"
+          "arrivalTime": "18:53",
+          "departureTime": "18:53"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "18:29",
-          "departureTime": "18:30"
+          "arrivalTime": "18:56",
+          "departureTime": "18:58"
         },
         {
           "station": "新竹",
-          "arrivalTime": "18:34",
-          "departureTime": "18:34"
+          "arrivalTime": "19:02",
+          "departureTime": "19:02"
         },
         {
           "station": "六家",
-          "arrivalTime": "18:15",
-          "departureTime": "18:15"
+          "arrivalTime": "18:42",
+          "departureTime": "18:42"
         }
       ]
     },
@@ -5519,40 +5519,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "17:47",
-      "arrivalTime": "18:06",
+      "departureTime": "18:14",
+      "arrivalTime": "18:34",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:00",
-          "departureTime": "18:01"
+          "arrivalTime": "18:28",
+          "departureTime": "18:29"
         },
         {
           "station": "新莊",
-          "arrivalTime": "17:58",
-          "departureTime": "17:58"
+          "arrivalTime": "18:25",
+          "departureTime": "18:26"
         },
         {
           "station": "千甲",
-          "arrivalTime": "17:54",
-          "departureTime": "17:54"
+          "arrivalTime": "18:21",
+          "departureTime": "18:21"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "17:50",
-          "departureTime": "17:51"
+          "arrivalTime": "18:17",
+          "departureTime": "18:18"
         },
         {
           "station": "新竹",
-          "arrivalTime": "17:47",
-          "departureTime": "17:47"
+          "arrivalTime": "18:14",
+          "departureTime": "18:14"
         },
         {
           "station": "六家",
-          "arrivalTime": "18:06",
-          "departureTime": "18:06"
+          "arrivalTime": "18:34",
+          "departureTime": "18:34"
         }
       ]
     },
@@ -5563,40 +5563,40 @@
       "mode": "TO_CITY",
       "originStation": "六家",
       "destinationStation": "新竹",
-      "departureTime": "19:15",
-      "arrivalTime": "19:34",
+      "departureTime": "19:42",
+      "arrivalTime": "20:02",
       "delayMinutes": 0,
       "platformHint": "六家站月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "19:19",
-          "departureTime": "19:20"
+          "arrivalTime": "19:46",
+          "departureTime": "19:47"
         },
         {
           "station": "新莊",
-          "arrivalTime": "19:22",
-          "departureTime": "19:22"
+          "arrivalTime": "19:49",
+          "departureTime": "19:49"
         },
         {
           "station": "千甲",
-          "arrivalTime": "19:26",
-          "departureTime": "19:26"
+          "arrivalTime": "19:53",
+          "departureTime": "19:53"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "19:29",
-          "departureTime": "19:30"
+          "arrivalTime": "19:56",
+          "departureTime": "19:58"
         },
         {
           "station": "新竹",
-          "arrivalTime": "19:34",
-          "departureTime": "19:34"
+          "arrivalTime": "20:02",
+          "departureTime": "20:02"
         },
         {
           "station": "六家",
-          "arrivalTime": "19:15",
-          "departureTime": "19:15"
+          "arrivalTime": "19:42",
+          "departureTime": "19:42"
         }
       ]
     },
@@ -5607,40 +5607,40 @@
       "mode": "TO_HSR",
       "originStation": "新竹",
       "destinationStation": "六家",
-      "departureTime": "18:45",
-      "arrivalTime": "19:04",
+      "departureTime": "19:14",
+      "arrivalTime": "19:34",
       "delayMinutes": 0,
       "platformHint": "往六家方向月台",
       "stops": [
         {
           "station": "竹中",
-          "arrivalTime": "18:58",
-          "departureTime": "18:59"
+          "arrivalTime": "19:28",
+          "departureTime": "19:29"
         },
         {
           "station": "新莊",
-          "arrivalTime": "18:56",
-          "departureTime": "18:56"
+          "arrivalTime": "19:25",
+          "departureTime": "19:26"
         },
         {
           "station": "千甲",
-          "arrivalTime": "18:52",
-          "departureTime": "18:52"
+          "arrivalTime": "19:21",
+          "departureTime": "19:21"
         },
         {
           "station": "北新竹",
-          "arrivalTime": "18:48",
-          "departureTime": "18:49"
+          "arrivalTime": "19:17",
+          "departureTime": "19:18"
         },
         {
           "station": "新竹",
-          "arrivalTime": "18:45",
-          "departureTime": "18:45"
+          "arrivalTime": "19:14",
+          "departureTime": "19:14"
         },
         {
           "station": "六家",
-          "arrivalTime": "19:04",
-          "departureTime": "19:04"
+          "arrivalTime": "19:34",
+          "departureTime": "19:34"
         }
       ]
     },
@@ -5757,6 +5757,142 @@
           "station": "新烏日",
           "arrivalTime": "08:02",
           "departureTime": "08:03"
+        }
+      ]
+    },
+    {
+      "trainNo": "區間快 2011",
+      "system": "TRA",
+      "routeId": "TXG_TRA_NORTH",
+      "mode": "TO_HSR",
+      "originStation": "台中",
+      "destinationStation": "新烏日",
+      "departureTime": "10:59",
+      "arrivalTime": "11:07",
+      "delayMinutes": 0,
+      "platformHint": "南下往新烏日月台",
+      "stops": [
+        {
+          "station": "大慶",
+          "arrivalTime": "11:03",
+          "departureTime": "11:04"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "10:58",
+          "departureTime": "10:59"
+        },
+        {
+          "station": "太原",
+          "arrivalTime": "10:53",
+          "departureTime": "10:54"
+        },
+        {
+          "station": "松竹",
+          "arrivalTime": "10:50",
+          "departureTime": "10:51"
+        },
+        {
+          "station": "豐原",
+          "arrivalTime": "10:41",
+          "departureTime": "10:42"
+        },
+        {
+          "station": "新烏日",
+          "arrivalTime": "11:07",
+          "departureTime": "11:08"
+        }
+      ]
+    },
+    {
+      "trainNo": "區間快 2011",
+      "system": "TRA",
+      "routeId": "TXG_TRA_SOUTH",
+      "mode": "TO_CITY",
+      "originStation": "新烏日",
+      "destinationStation": "彰化",
+      "departureTime": "11:08",
+      "arrivalTime": "11:18",
+      "delayMinutes": 0,
+      "platformHint": "新烏日南下月台",
+      "stops": [
+        {
+          "station": "彰化",
+          "arrivalTime": "11:18",
+          "departureTime": "11:18"
+        },
+        {
+          "station": "新烏日",
+          "arrivalTime": "11:07",
+          "departureTime": "11:08"
+        }
+      ]
+    },
+    {
+      "trainNo": "區間快 2012",
+      "system": "TRA",
+      "routeId": "TXG_TRA_NORTH",
+      "mode": "TO_CITY",
+      "originStation": "新烏日",
+      "destinationStation": "台中",
+      "departureTime": "09:15",
+      "arrivalTime": "09:24",
+      "delayMinutes": 0,
+      "platformHint": "新烏日北上月台",
+      "stops": [
+        {
+          "station": "大慶",
+          "arrivalTime": "09:18",
+          "departureTime": "09:20"
+        },
+        {
+          "station": "台中",
+          "arrivalTime": "09:24",
+          "departureTime": "09:26"
+        },
+        {
+          "station": "太原",
+          "arrivalTime": "09:30",
+          "departureTime": "09:31"
+        },
+        {
+          "station": "松竹",
+          "arrivalTime": "09:33",
+          "departureTime": "09:33"
+        },
+        {
+          "station": "豐原",
+          "arrivalTime": "09:42",
+          "departureTime": "09:43"
+        },
+        {
+          "station": "新烏日",
+          "arrivalTime": "09:12",
+          "departureTime": "09:15"
+        }
+      ]
+    },
+    {
+      "trainNo": "區間快 2012",
+      "system": "TRA",
+      "routeId": "TXG_TRA_SOUTH",
+      "mode": "TO_HSR",
+      "originStation": "彰化",
+      "destinationStation": "新烏日",
+      "departureTime": "09:03",
+      "arrivalTime": "09:12",
+      "delayMinutes": 0,
+      "platformHint": "北上往新烏日月台",
+      "stops": [
+        {
+          "station": "彰化",
+          "arrivalTime": "09:03",
+          "departureTime": "09:03"
+        },
+        {
+          "station": "新烏日",
+          "arrivalTime": "09:12",
+          "departureTime": "09:15"
         }
       ]
     },
@@ -5918,19 +6054,19 @@
       "originStation": "新烏日",
       "destinationStation": "彰化",
       "departureTime": "18:33",
-      "arrivalTime": "18:42",
+      "arrivalTime": "18:43",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "彰化",
-          "arrivalTime": "18:42",
-          "departureTime": "18:44"
+          "arrivalTime": "18:43",
+          "departureTime": "18:45"
         },
         {
           "station": "員林",
-          "arrivalTime": "18:57",
-          "departureTime": "18:58"
+          "arrivalTime": "18:58",
+          "departureTime": "18:59"
         },
         {
           "station": "新烏日",
@@ -7761,45 +7897,45 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "台中",
-      "departureTime": "07:44",
-      "arrivalTime": "07:56",
+      "departureTime": "07:41",
+      "arrivalTime": "07:54",
       "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "07:49",
-          "departureTime": "07:50"
+          "arrivalTime": "07:47",
+          "departureTime": "07:48"
         },
         {
           "station": "五權",
-          "arrivalTime": "07:53",
-          "departureTime": "07:53"
+          "arrivalTime": "07:50",
+          "departureTime": "07:51"
         },
         {
           "station": "台中",
-          "arrivalTime": "07:56",
-          "departureTime": "07:58"
+          "arrivalTime": "07:54",
+          "departureTime": "07:56"
         },
         {
           "station": "太原",
-          "arrivalTime": "08:03",
-          "departureTime": "08:04"
+          "arrivalTime": "08:02",
+          "departureTime": "08:03"
         },
         {
           "station": "松竹",
-          "arrivalTime": "08:06",
-          "departureTime": "08:07"
+          "arrivalTime": "08:05",
+          "departureTime": "08:06"
         },
         {
           "station": "豐原",
-          "arrivalTime": "08:19",
-          "departureTime": "08:21"
+          "arrivalTime": "08:18",
+          "departureTime": "08:20"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "07:42",
-          "departureTime": "07:44"
+          "arrivalTime": "07:36",
+          "departureTime": "07:41"
         }
       ]
     },
@@ -7810,30 +7946,30 @@
       "mode": "TO_HSR",
       "originStation": "彰化",
       "destinationStation": "新烏日",
-      "departureTime": "07:26",
-      "arrivalTime": "07:42",
+      "departureTime": "07:25",
+      "arrivalTime": "07:36",
       "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "07:33",
-          "departureTime": "07:38"
+          "arrivalTime": "07:31",
+          "departureTime": "07:32"
         },
         {
           "station": "彰化",
-          "arrivalTime": "07:23",
-          "departureTime": "07:26"
+          "arrivalTime": "07:22",
+          "departureTime": "07:25"
         },
         {
           "station": "員林",
-          "arrivalTime": "07:05",
-          "departureTime": "07:06"
+          "arrivalTime": "07:04",
+          "departureTime": "07:05"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "07:42",
-          "departureTime": "07:44"
+          "arrivalTime": "07:36",
+          "departureTime": "07:41"
         }
       ]
     },
@@ -8037,7 +8173,7 @@
         {
           "station": "竹南",
           "arrivalTime": "09:58",
-          "departureTime": "09:59"
+          "departureTime": "10:01"
         },
         {
           "station": "豐富",
@@ -8201,7 +8337,7 @@
       "destinationStation": "苗栗",
       "departureTime": "10:17",
       "arrivalTime": "10:21",
-      "delayMinutes": 11,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -8235,7 +8371,7 @@
       "destinationStation": "豐富",
       "departureTime": "10:07",
       "arrivalTime": "10:16",
-      "delayMinutes": 11,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -8264,7 +8400,7 @@
       "destinationStation": "新烏日",
       "departureTime": "11:26",
       "arrivalTime": "11:37",
-      "delayMinutes": 11,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -8313,7 +8449,7 @@
       "destinationStation": "彰化",
       "departureTime": "11:38",
       "arrivalTime": "11:48",
-      "delayMinutes": 11,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -8571,7 +8707,7 @@
       "destinationStation": "苗栗",
       "departureTime": "11:12",
       "arrivalTime": "11:16",
-      "delayMinutes": 21,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -8605,7 +8741,7 @@
       "destinationStation": "豐富",
       "departureTime": "11:02",
       "arrivalTime": "11:11",
-      "delayMinutes": 21,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -8634,7 +8770,7 @@
       "destinationStation": "新烏日",
       "departureTime": "12:28",
       "arrivalTime": "12:39",
-      "delayMinutes": 21,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -8683,7 +8819,7 @@
       "destinationStation": "彰化",
       "departureTime": "12:40",
       "arrivalTime": "12:50",
-      "delayMinutes": 21,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -8795,7 +8931,7 @@
       "destinationStation": "苗栗",
       "departureTime": "12:06",
       "arrivalTime": "12:10",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -8829,7 +8965,7 @@
       "destinationStation": "豐富",
       "departureTime": "11:56",
       "arrivalTime": "12:05",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -8858,7 +8994,7 @@
       "destinationStation": "新烏日",
       "departureTime": "13:21",
       "arrivalTime": "13:33",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -8907,7 +9043,7 @@
       "destinationStation": "彰化",
       "departureTime": "13:34",
       "arrivalTime": "13:44",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -8941,7 +9077,7 @@
       "destinationStation": "豐富",
       "departureTime": "12:50",
       "arrivalTime": "12:53",
-      "delayMinutes": 16,
+      "delayMinutes": 0,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -8975,7 +9111,7 @@
       "destinationStation": "竹南",
       "departureTime": "12:54",
       "arrivalTime": "13:03",
-      "delayMinutes": 16,
+      "delayMinutes": 0,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -9004,7 +9140,7 @@
       "destinationStation": "台中",
       "departureTime": "11:31",
       "arrivalTime": "11:42",
-      "delayMinutes": 16,
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -9053,7 +9189,7 @@
       "destinationStation": "新烏日",
       "departureTime": "11:21",
       "arrivalTime": "11:30",
-      "delayMinutes": 16,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -9087,7 +9223,7 @@
       "destinationStation": "苗栗",
       "departureTime": "13:13",
       "arrivalTime": "13:17",
-      "delayMinutes": 7,
+      "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -9121,7 +9257,7 @@
       "destinationStation": "豐富",
       "departureTime": "13:03",
       "arrivalTime": "13:12",
-      "delayMinutes": 7,
+      "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -9150,7 +9286,7 @@
       "destinationStation": "新烏日",
       "departureTime": "14:28",
       "arrivalTime": "14:39",
-      "delayMinutes": 7,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -9199,7 +9335,7 @@
       "destinationStation": "彰化",
       "departureTime": "14:44",
       "arrivalTime": "14:55",
-      "delayMinutes": 7,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -9973,7 +10109,7 @@
       "destinationStation": "豐富",
       "departureTime": "15:43",
       "arrivalTime": "15:46",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -10007,7 +10143,7 @@
       "destinationStation": "竹南",
       "departureTime": "15:47",
       "arrivalTime": "15:56",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -10036,7 +10172,7 @@
       "destinationStation": "台中",
       "departureTime": "14:29",
       "arrivalTime": "14:41",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -10085,7 +10221,7 @@
       "destinationStation": "新烏日",
       "departureTime": "14:13",
       "arrivalTime": "14:24",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -10422,12 +10558,12 @@
         {
           "station": "銅鑼",
           "arrivalTime": "17:45",
-          "departureTime": "17:51"
+          "departureTime": "17:52"
         },
         {
           "station": "三義",
-          "arrivalTime": "17:59",
-          "departureTime": "18:05"
+          "arrivalTime": "18:00",
+          "departureTime": "18:06"
         },
         {
           "station": "豐富",
@@ -10472,45 +10608,45 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "18:45",
-      "arrivalTime": "18:56",
+      "departureTime": "18:46",
+      "arrivalTime": "18:57",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "18:50",
-          "departureTime": "18:51"
+          "arrivalTime": "18:51",
+          "departureTime": "18:52"
         },
         {
           "station": "五權",
-          "arrivalTime": "18:47",
-          "departureTime": "18:48"
+          "arrivalTime": "18:48",
+          "departureTime": "18:49"
         },
         {
           "station": "台中",
-          "arrivalTime": "18:44",
-          "departureTime": "18:45"
+          "arrivalTime": "18:45",
+          "departureTime": "18:46"
         },
         {
           "station": "太原",
-          "arrivalTime": "18:37",
-          "departureTime": "18:38"
+          "arrivalTime": "18:38",
+          "departureTime": "18:39"
         },
         {
           "station": "松竹",
-          "arrivalTime": "18:35",
-          "departureTime": "18:35"
+          "arrivalTime": "18:36",
+          "departureTime": "18:36"
         },
         {
           "station": "豐原",
-          "arrivalTime": "18:22",
-          "departureTime": "18:23"
+          "arrivalTime": "18:23",
+          "departureTime": "18:24"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "18:56",
-          "departureTime": "18:57"
+          "arrivalTime": "18:57",
+          "departureTime": "18:58"
         }
       ]
     },
@@ -10521,30 +10657,30 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "彰化",
-      "departureTime": "18:57",
-      "arrivalTime": "19:07",
+      "departureTime": "18:58",
+      "arrivalTime": "19:08",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "19:00",
-          "departureTime": "19:01"
+          "arrivalTime": "19:01",
+          "departureTime": "19:02"
         },
         {
           "station": "彰化",
-          "arrivalTime": "19:07",
-          "departureTime": "19:09"
+          "arrivalTime": "19:08",
+          "departureTime": "19:10"
         },
         {
           "station": "員林",
-          "arrivalTime": "19:26",
+          "arrivalTime": "19:27",
           "departureTime": "19:28"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "18:56",
-          "departureTime": "18:57"
+          "arrivalTime": "18:57",
+          "departureTime": "18:58"
         }
       ]
     },
@@ -10764,14 +10900,14 @@
       "mode": "TO_CITY",
       "originStation": "豐富",
       "destinationStation": "苗栗",
-      "departureTime": "18:13",
-      "arrivalTime": "18:17",
+      "departureTime": "18:14",
+      "arrivalTime": "18:18",
       "delayMinutes": 0,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
           "station": "苗栗",
-          "arrivalTime": "18:17",
+          "arrivalTime": "18:18",
           "departureTime": "18:19"
         },
         {
@@ -10786,8 +10922,8 @@
         },
         {
           "station": "豐富",
-          "arrivalTime": "18:12",
-          "departureTime": "18:13"
+          "arrivalTime": "18:13",
+          "departureTime": "18:14"
         }
       ]
     },
@@ -10798,25 +10934,25 @@
       "mode": "TO_HSR",
       "originStation": "竹南",
       "destinationStation": "豐富",
-      "departureTime": "18:03",
-      "arrivalTime": "18:12",
+      "departureTime": "18:04",
+      "arrivalTime": "18:13",
       "delayMinutes": 0,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
           "station": "造橋",
-          "arrivalTime": "18:07",
-          "departureTime": "18:08"
+          "arrivalTime": "18:08",
+          "departureTime": "18:09"
         },
         {
           "station": "竹南",
-          "arrivalTime": "18:02",
-          "departureTime": "18:03"
+          "arrivalTime": "18:03",
+          "departureTime": "18:04"
         },
         {
           "station": "豐富",
-          "arrivalTime": "18:12",
-          "departureTime": "18:13"
+          "arrivalTime": "18:13",
+          "departureTime": "18:14"
         }
       ]
     },
@@ -11963,7 +12099,7 @@
       "destinationStation": "苗栗",
       "departureTime": "21:14",
       "arrivalTime": "21:18",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "豐富站南下月台",
       "stops": [
         {
@@ -11997,7 +12133,7 @@
       "destinationStation": "豐富",
       "departureTime": "21:04",
       "arrivalTime": "21:13",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "南下往豐富方向月台",
       "stops": [
         {
@@ -12026,7 +12162,7 @@
       "destinationStation": "新烏日",
       "departureTime": "22:22",
       "arrivalTime": "22:33",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -12075,7 +12211,7 @@
       "destinationStation": "彰化",
       "departureTime": "22:34",
       "arrivalTime": "22:44",
-      "delayMinutes": 0,
+      "delayMinutes": 3,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -12755,30 +12891,30 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "07:16",
-      "arrivalTime": "07:28",
+      "departureTime": "07:14",
+      "arrivalTime": "07:26",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "07:22",
-          "departureTime": "07:23"
+          "arrivalTime": "07:20",
+          "departureTime": "07:21"
         },
         {
           "station": "五權",
-          "arrivalTime": "07:19",
-          "departureTime": "07:20"
+          "arrivalTime": "07:17",
+          "departureTime": "07:18"
         },
         {
           "station": "台中",
-          "arrivalTime": "07:16",
-          "departureTime": "07:16"
+          "arrivalTime": "07:14",
+          "departureTime": "07:14"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "07:28",
-          "departureTime": "07:29"
+          "arrivalTime": "07:26",
+          "departureTime": "07:27"
         }
       ]
     },
@@ -12789,20 +12925,20 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "成功",
-      "departureTime": "07:29",
-      "arrivalTime": "07:33",
+      "departureTime": "07:27",
+      "arrivalTime": "07:31",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "07:33",
+          "arrivalTime": "07:31",
           "departureTime": "07:33"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "07:28",
-          "departureTime": "07:29"
+          "arrivalTime": "07:26",
+          "departureTime": "07:27"
         }
       ]
     },
@@ -12959,24 +13095,24 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "台中",
-      "departureTime": "07:03",
-      "arrivalTime": "07:15",
+      "departureTime": "07:02",
+      "arrivalTime": "07:13",
       "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "07:08",
-          "departureTime": "07:09"
+          "arrivalTime": "07:07",
+          "departureTime": "07:08"
         },
         {
           "station": "五權",
-          "arrivalTime": "07:12",
-          "departureTime": "07:12"
+          "arrivalTime": "07:10",
+          "departureTime": "07:11"
         },
         {
           "station": "台中",
-          "arrivalTime": "07:15",
+          "arrivalTime": "07:13",
           "departureTime": "07:18"
         },
         {
@@ -12997,7 +13133,7 @@
         {
           "station": "新烏日",
           "arrivalTime": "07:01",
-          "departureTime": "07:03"
+          "departureTime": "07:02"
         }
       ]
     },
@@ -13021,7 +13157,7 @@
         {
           "station": "新烏日",
           "arrivalTime": "07:01",
-          "departureTime": "07:03"
+          "departureTime": "07:02"
         }
       ]
     },
@@ -13354,7 +13490,7 @@
       "destinationStation": "新烏日",
       "departureTime": "13:10",
       "arrivalTime": "13:21",
-      "delayMinutes": 8,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -13403,7 +13539,7 @@
       "destinationStation": "成功",
       "departureTime": "13:22",
       "arrivalTime": "13:26",
-      "delayMinutes": 8,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -13485,7 +13621,7 @@
       "destinationStation": "新烏日",
       "departureTime": "13:59",
       "arrivalTime": "14:10",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -13534,7 +13670,7 @@
       "destinationStation": "成功",
       "departureTime": "14:11",
       "arrivalTime": "14:14",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -14069,18 +14205,18 @@
         },
         {
           "station": "台中",
-          "arrivalTime": "18:05",
+          "arrivalTime": "18:06",
           "departureTime": "18:07"
         },
         {
           "station": "太原",
-          "arrivalTime": "17:58",
-          "departureTime": "17:59"
+          "arrivalTime": "17:59",
+          "departureTime": "18:00"
         },
         {
           "station": "松竹",
           "arrivalTime": "17:56",
-          "departureTime": "17:56"
+          "departureTime": "17:57"
         },
         {
           "station": "豐原",
@@ -14198,45 +14334,45 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "18:50",
-      "arrivalTime": "19:01",
+      "departureTime": "18:56",
+      "arrivalTime": "19:08",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "18:55",
-          "departureTime": "18:56"
+          "arrivalTime": "19:01",
+          "departureTime": "19:02"
         },
         {
           "station": "五權",
-          "arrivalTime": "18:52",
-          "departureTime": "18:53"
+          "arrivalTime": "18:58",
+          "departureTime": "18:59"
         },
         {
           "station": "台中",
-          "arrivalTime": "18:49",
-          "departureTime": "18:50"
+          "arrivalTime": "18:54",
+          "departureTime": "18:56"
         },
         {
           "station": "太原",
-          "arrivalTime": "18:42",
-          "departureTime": "18:43"
+          "arrivalTime": "18:47",
+          "departureTime": "18:48"
         },
         {
           "station": "松竹",
-          "arrivalTime": "18:40",
-          "departureTime": "18:40"
+          "arrivalTime": "18:45",
+          "departureTime": "18:45"
         },
         {
           "station": "豐原",
-          "arrivalTime": "18:27",
-          "departureTime": "18:27"
+          "arrivalTime": "18:32",
+          "departureTime": "18:32"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "19:01",
-          "departureTime": "19:02"
+          "arrivalTime": "19:08",
+          "departureTime": "19:15"
         }
       ]
     },
@@ -14247,20 +14383,20 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "成功",
-      "departureTime": "19:02",
-      "arrivalTime": "19:06",
+      "departureTime": "19:15",
+      "arrivalTime": "19:19",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "19:06",
-          "departureTime": "19:10"
+          "arrivalTime": "19:19",
+          "departureTime": "19:20"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "19:01",
-          "departureTime": "19:02"
+          "arrivalTime": "19:08",
+          "departureTime": "19:15"
         }
       ]
     },
@@ -14921,30 +15057,30 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "15:55",
-      "arrivalTime": "16:03",
+      "departureTime": "15:54",
+      "arrivalTime": "16:02",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "15:59",
-          "departureTime": "16:00"
+          "arrivalTime": "15:58",
+          "departureTime": "15:59"
         },
         {
           "station": "台中",
-          "arrivalTime": "15:53",
-          "departureTime": "15:55"
+          "arrivalTime": "15:52",
+          "departureTime": "15:54"
         },
         {
           "station": "太原",
-          "arrivalTime": "15:48",
-          "departureTime": "15:49"
+          "arrivalTime": "15:47",
+          "departureTime": "15:48"
         },
         {
           "station": "松竹",
-          "arrivalTime": "15:45",
-          "departureTime": "15:46"
+          "arrivalTime": "15:44",
+          "departureTime": "15:45"
         },
         {
           "station": "豐原",
@@ -14953,8 +15089,8 @@
         },
         {
           "station": "新烏日",
-          "arrivalTime": "16:03",
-          "departureTime": "16:04"
+          "arrivalTime": "16:02",
+          "departureTime": "16:03"
         }
       ]
     },
@@ -14965,7 +15101,7 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "彰化",
-      "departureTime": "16:04",
+      "departureTime": "16:03",
       "arrivalTime": "16:12",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
@@ -14982,8 +15118,8 @@
         },
         {
           "station": "新烏日",
-          "arrivalTime": "16:03",
-          "departureTime": "16:04"
+          "arrivalTime": "16:02",
+          "departureTime": "16:03"
         }
       ]
     },
@@ -15235,7 +15371,7 @@
       "destinationStation": "豐富",
       "departureTime": "11:38",
       "arrivalTime": "11:41",
-      "delayMinutes": 82,
+      "delayMinutes": 0,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -15269,7 +15405,7 @@
       "destinationStation": "竹南",
       "departureTime": "11:42",
       "arrivalTime": "11:52",
-      "delayMinutes": 82,
+      "delayMinutes": 0,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -15298,7 +15434,7 @@
       "destinationStation": "台中",
       "departureTime": "10:20",
       "arrivalTime": "10:32",
-      "delayMinutes": 82,
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -15347,7 +15483,7 @@
       "destinationStation": "新烏日",
       "departureTime": "10:10",
       "arrivalTime": "10:19",
-      "delayMinutes": 82,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -15462,45 +15598,45 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "05:50",
-      "arrivalTime": "06:01",
+      "departureTime": "05:46",
+      "arrivalTime": "05:57",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "05:55",
-          "departureTime": "05:56"
+          "arrivalTime": "05:51",
+          "departureTime": "05:52"
         },
         {
           "station": "五權",
-          "arrivalTime": "05:52",
-          "departureTime": "05:53"
+          "arrivalTime": "05:48",
+          "departureTime": "05:49"
         },
         {
           "station": "台中",
-          "arrivalTime": "05:49",
-          "departureTime": "05:50"
+          "arrivalTime": "05:45",
+          "departureTime": "05:46"
         },
         {
           "station": "太原",
-          "arrivalTime": "05:42",
-          "departureTime": "05:43"
+          "arrivalTime": "05:38",
+          "departureTime": "05:39"
         },
         {
           "station": "松竹",
-          "arrivalTime": "05:40",
-          "departureTime": "05:40"
+          "arrivalTime": "05:36",
+          "departureTime": "05:36"
         },
         {
           "station": "豐原",
-          "arrivalTime": "05:27",
-          "departureTime": "05:28"
+          "arrivalTime": "05:23",
+          "departureTime": "05:24"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "06:01",
-          "departureTime": "06:02"
+          "arrivalTime": "05:57",
+          "departureTime": "05:58"
         }
       ]
     },
@@ -15511,30 +15647,30 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "彰化",
-      "departureTime": "06:02",
-      "arrivalTime": "06:13",
+      "departureTime": "05:58",
+      "arrivalTime": "06:08",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "06:05",
-          "departureTime": "06:06"
+          "arrivalTime": "06:01",
+          "departureTime": "06:02"
         },
         {
           "station": "彰化",
-          "arrivalTime": "06:13",
-          "departureTime": "06:15"
+          "arrivalTime": "06:08",
+          "departureTime": "06:14"
         },
         {
           "station": "員林",
-          "arrivalTime": "06:33",
+          "arrivalTime": "06:32",
           "departureTime": "06:40"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "06:01",
-          "departureTime": "06:02"
+          "arrivalTime": "05:57",
+          "departureTime": "05:58"
         }
       ]
     },
@@ -16025,7 +16161,7 @@
       "destinationStation": "新烏日",
       "departureTime": "09:01",
       "arrivalTime": "09:12",
-      "delayMinutes": 13,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -16074,7 +16210,7 @@
       "destinationStation": "彰化",
       "departureTime": "09:13",
       "arrivalTime": "09:23",
-      "delayMinutes": 13,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -16106,24 +16242,24 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "台中",
-      "departureTime": "15:06",
-      "arrivalTime": "15:18",
-      "delayMinutes": 3,
+      "departureTime": "15:05",
+      "arrivalTime": "15:17",
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "15:11",
-          "departureTime": "15:12"
+          "arrivalTime": "15:10",
+          "departureTime": "15:11"
         },
         {
           "station": "五權",
-          "arrivalTime": "15:15",
-          "departureTime": "15:15"
+          "arrivalTime": "15:14",
+          "departureTime": "15:14"
         },
         {
           "station": "台中",
-          "arrivalTime": "15:18",
+          "arrivalTime": "15:17",
           "departureTime": "15:21"
         },
         {
@@ -16144,7 +16280,7 @@
         {
           "station": "新烏日",
           "arrivalTime": "15:04",
-          "departureTime": "15:06"
+          "departureTime": "15:05"
         }
       ]
     },
@@ -16157,7 +16293,7 @@
       "destinationStation": "新烏日",
       "departureTime": "14:55",
       "arrivalTime": "15:04",
-      "delayMinutes": 3,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -16178,7 +16314,7 @@
         {
           "station": "新烏日",
           "arrivalTime": "15:04",
-          "departureTime": "15:06"
+          "departureTime": "15:05"
         }
       ]
     },
@@ -16191,7 +16327,7 @@
       "destinationStation": "新烏日",
       "departureTime": "09:54",
       "arrivalTime": "10:06",
-      "delayMinutes": 4,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -16240,7 +16376,7 @@
       "destinationStation": "彰化",
       "departureTime": "10:07",
       "arrivalTime": "10:17",
-      "delayMinutes": 4,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -16274,7 +16410,7 @@
       "destinationStation": "台中",
       "departureTime": "15:59",
       "arrivalTime": "16:11",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -16323,7 +16459,7 @@
       "destinationStation": "新烏日",
       "departureTime": "15:36",
       "arrivalTime": "15:46",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -16357,7 +16493,7 @@
       "destinationStation": "新烏日",
       "departureTime": "10:48",
       "arrivalTime": "10:59",
-      "delayMinutes": 8,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -16406,7 +16542,7 @@
       "destinationStation": "彰化",
       "departureTime": "11:00",
       "arrivalTime": "11:10",
-      "delayMinutes": 8,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -16523,7 +16659,7 @@
       "destinationStation": "新烏日",
       "departureTime": "11:54",
       "arrivalTime": "12:06",
-      "delayMinutes": 5,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -16572,7 +16708,7 @@
       "destinationStation": "彰化",
       "departureTime": "12:09",
       "arrivalTime": "12:20",
-      "delayMinutes": 5,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -16606,7 +16742,7 @@
       "destinationStation": "台中",
       "departureTime": "17:50",
       "arrivalTime": "18:03",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -16655,7 +16791,7 @@
       "destinationStation": "新烏日",
       "departureTime": "17:40",
       "arrivalTime": "17:49",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -16689,7 +16825,7 @@
       "destinationStation": "新烏日",
       "departureTime": "12:46",
       "arrivalTime": "12:57",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -16738,7 +16874,7 @@
       "destinationStation": "彰化",
       "departureTime": "12:58",
       "arrivalTime": "13:08",
-      "delayMinutes": 24,
+      "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -17416,7 +17552,7 @@
       "destinationStation": "豐富",
       "departureTime": "23:46",
       "arrivalTime": "23:49",
-      "delayMinutes": 0,
+      "delayMinutes": 12,
       "platformHint": "北上往豐富方向月台",
       "stops": [
         {
@@ -17450,7 +17586,7 @@
       "destinationStation": "竹南",
       "departureTime": "23:50",
       "arrivalTime": "00:00",
-      "delayMinutes": 0,
+      "delayMinutes": 12,
       "platformHint": "豐富站北上月台",
       "stops": [
         {
@@ -17479,7 +17615,7 @@
       "destinationStation": "台中",
       "departureTime": "22:33",
       "arrivalTime": "22:45",
-      "delayMinutes": 0,
+      "delayMinutes": 12,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -17528,7 +17664,7 @@
       "destinationStation": "新烏日",
       "departureTime": "22:23",
       "arrivalTime": "22:32",
-      "delayMinutes": 0,
+      "delayMinutes": 12,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -17645,7 +17781,7 @@
       "destinationStation": "台中",
       "departureTime": "23:26",
       "arrivalTime": "23:37",
-      "delayMinutes": 0,
+      "delayMinutes": 17,
       "platformHint": "新烏日北上月台",
       "stops": [
         {
@@ -17694,7 +17830,7 @@
       "destinationStation": "新烏日",
       "departureTime": "23:16",
       "arrivalTime": "23:25",
-      "delayMinutes": 0,
+      "delayMinutes": 17,
       "platformHint": "北上往新烏日月台",
       "stops": [
         {
@@ -17809,30 +17945,30 @@
       "mode": "TO_HSR",
       "originStation": "台中",
       "destinationStation": "新烏日",
-      "departureTime": "18:31",
-      "arrivalTime": "18:42",
+      "departureTime": "18:32",
+      "arrivalTime": "18:43",
       "delayMinutes": 0,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
           "station": "大慶",
-          "arrivalTime": "18:36",
-          "departureTime": "18:37"
+          "arrivalTime": "18:37",
+          "departureTime": "18:38"
         },
         {
           "station": "五權",
-          "arrivalTime": "18:33",
-          "departureTime": "18:34"
+          "arrivalTime": "18:34",
+          "departureTime": "18:35"
         },
         {
           "station": "台中",
-          "arrivalTime": "18:29",
-          "departureTime": "18:31"
+          "arrivalTime": "18:30",
+          "departureTime": "18:32"
         },
         {
           "station": "太原",
           "arrivalTime": "18:12",
-          "departureTime": "18:23"
+          "departureTime": "18:24"
         },
         {
           "station": "松竹",
@@ -17846,8 +17982,8 @@
         },
         {
           "station": "新烏日",
-          "arrivalTime": "18:42",
-          "departureTime": "18:43"
+          "arrivalTime": "18:43",
+          "departureTime": "18:44"
         }
       ]
     },
@@ -17858,30 +17994,30 @@
       "mode": "TO_CITY",
       "originStation": "新烏日",
       "destinationStation": "彰化",
-      "departureTime": "18:43",
-      "arrivalTime": "18:53",
+      "departureTime": "18:44",
+      "arrivalTime": "18:54",
       "delayMinutes": 0,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
           "station": "成功",
-          "arrivalTime": "18:46",
-          "departureTime": "18:47"
+          "arrivalTime": "18:47",
+          "departureTime": "18:48"
         },
         {
           "station": "彰化",
-          "arrivalTime": "18:53",
-          "departureTime": "18:55"
+          "arrivalTime": "18:54",
+          "departureTime": "18:56"
         },
         {
           "station": "員林",
-          "arrivalTime": "19:12",
-          "departureTime": "19:13"
+          "arrivalTime": "19:13",
+          "departureTime": "19:14"
         },
         {
           "station": "新烏日",
-          "arrivalTime": "18:42",
-          "departureTime": "18:43"
+          "arrivalTime": "18:43",
+          "departureTime": "18:44"
         }
       ]
     },
@@ -17977,7 +18113,7 @@
       "destinationStation": "新烏日",
       "departureTime": "20:57",
       "arrivalTime": "21:08",
-      "delayMinutes": 0,
+      "delayMinutes": 8,
       "platformHint": "南下往新烏日月台",
       "stops": [
         {
@@ -18026,7 +18162,7 @@
       "destinationStation": "彰化",
       "departureTime": "21:09",
       "arrivalTime": "21:19",
-      "delayMinutes": 0,
+      "delayMinutes": 8,
       "platformHint": "新烏日南下月台",
       "stops": [
         {
@@ -19688,7 +19824,7 @@
       "destinationStation": "台南",
       "departureTime": "13:28",
       "arrivalTime": "13:51",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "沙崙站月台",
       "stops": [
         {
@@ -19727,7 +19863,7 @@
       "destinationStation": "沙崙",
       "departureTime": "13:36",
       "arrivalTime": "14:00",
-      "delayMinutes": 1,
+      "delayMinutes": 0,
       "platformHint": "往沙崙方向月台",
       "stops": [
         {
@@ -20430,7 +20566,7 @@
         {
           "station": "善化",
           "arrivalTime": "17:29",
-          "departureTime": "17:29"
+          "departureTime": "17:30"
         },
         {
           "station": "沙崙",
@@ -20695,7 +20831,7 @@
         {
           "station": "善化",
           "arrivalTime": "19:13",
-          "departureTime": "19:13"
+          "departureTime": "19:16"
         },
         {
           "station": "沙崙",
@@ -21091,7 +21227,7 @@
         },
         {
           "station": "善化",
-          "arrivalTime": "19:41",
+          "arrivalTime": "19:40",
           "departureTime": "19:41"
         },
         {
@@ -21804,7 +21940,7 @@
         },
         {
           "station": "善化",
-          "arrivalTime": "18:33",
+          "arrivalTime": "18:31",
           "departureTime": "18:33"
         },
         {
